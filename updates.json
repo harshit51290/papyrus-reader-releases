@@ -1,10 +1,10 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publishedAt": "2026-12-13",
-  "notes": "First Windows build: local read-aloud, notes, search, and local issue reports.",
+  "notes": "UI polish: panels adapt to window width, larger click targets, clearer speech status, and a local issue report.",
   "apkUrl": null,
   "windowsUrl": "https://github.com/harshit51290/papyrus-reader-releases/releases/latest/download/papyrus-reader.msi",
-  "releaseUrl": "https://github.com/harshit51290/papyrus-reader-releases/releases/tag/v0.1.0",
-  "sha256": "42331ff1078a1cfe240b0271d0be79482e2a221d19a9d1166262cf2b557722cc",
+  "releaseUrl": "https://github.com/harshit51290/papyrus-reader-releases/releases/tag/v0.2.0",
+  "sha256": "0c29691489f824494d8e967707032bdff946153cb62b1d4da0b689184cc3395a",
   "autoInstall": true
 }
