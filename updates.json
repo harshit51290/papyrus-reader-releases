@@ -1,10 +1,10 @@
 {
   "version": "0.2.0",
-  "publishedAt": "2026-12-13",
-  "notes": "UI polish: panels adapt to window width, larger click targets, clearer speech status, and a local issue report.",
+  "publishedAt": "2026-12-14",
+  "notes": "UI polish: audio dock moved below the panes, panels adapt to window width, larger click targets, clearer search text, scrollable toolbar, and a local issue report.",
   "apkUrl": null,
   "windowsUrl": "https://github.com/harshit51290/papyrus-reader-releases/releases/latest/download/papyrus-reader.msi",
   "releaseUrl": "https://github.com/harshit51290/papyrus-reader-releases/releases/tag/v0.2.0",
-  "sha256": "0c29691489f824494d8e967707032bdff946153cb62b1d4da0b689184cc3395a",
+  "sha256": "7c85e4b17a1563235d0c1e60d9ab3ad406c5b56f529698f355ecb638507e7680",
   "autoInstall": true
 }
